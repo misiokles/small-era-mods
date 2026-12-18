@@ -1,8 +1,8 @@
 {
-"name" : "Enroth Colors",
-"description" : "Mod brings darker color flags and replace tan flag with yellow one.",
-"version":"1.0",
-"author":"feanor, MK and Avatar",
-"contact":"",
-"modType":"Graphical"
+	"name" : "Enroth Colors",
+	"description" : "Mod brings darker color flags and replace tan flag with yellow one.",
+	"version" : "1.0",
+	"author" : "feanor, MK and Avatar",
+	"contact" : "",
+	"modType" : "Graphical"
 }
