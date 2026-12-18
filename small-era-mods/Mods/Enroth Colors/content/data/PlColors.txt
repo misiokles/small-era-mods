@@ -1,0 +1,8 @@
+Red
+Blue
+Yellow
+Green
+Orange
+Purple
+Teal
+Pink
